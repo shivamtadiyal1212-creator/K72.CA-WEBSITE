@@ -1,0 +1,38 @@
+@import "tailwindcss";
+@font-face {
+  font-family: font1;
+  src: url(../public/font1.woff2);
+}
+@font-face {
+  font-family: font2;
+  src: url(../public/font2.woff2);
+}
+@keyframes moveAnimation {
+  from{
+    transform: translateX(0);
+  }
+  to{
+    transform: translateX(-100%);
+  }
+}
+.moveX{
+  animation:moveAnimation  10s infinite linear 
+}
+.moveLink{
+  opacity: 0;
+  scale:0.8
+}
+.link:hover .moveLink{
+  opacity:1;
+  scale:1;
+  transition: all 1s ease-in-out;
+}
+.link:hover .heading{
+  opacity: 0;
+  scale:0.2;
+  transition: all 0.7s ease-in-out;
+}
+.box:hover .cut{
+  background-color: #D3FD50;
+  transition: all 0.3s ease-in-out;
+}
